@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Map and Arrange Array</title>
+</head>
+<body>
+  <h2>Map and Arrange (Sort) Array Example</h2>
+  <p id="original"></p>
+  <p id="mapped"></p>
+  <p id="sorted"></p>
+
+  <script>
+    // Original array
+    let numbers = [5, 2, 9, 1, 7];
+
+    // Display original array
+    document.getElementById("original").innerHTML = "Original Array: " + numbers;
+
+    // Map: Multiply each number by 2
+    let mappedArray = numbers.map(num => num * 2);
+    document.getElementById("mapped").innerHTML = "Mapped Array (×2): " + mappedArray;
+
+    // Arrange (Sort) the array in ascending order
+    let sortedArray = [...mappedArray].sort((a, b) => a - b);
+    document.getElementById("sorted").innerHTML = "Sorted Array: " + sortedArray;
+  </script>
+</body>
+</html>
